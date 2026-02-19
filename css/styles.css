@@ -1,0 +1,63 @@
+* {
+  font-family: Roboto, Helvetica, sans-serif;
+  margin: 0;
+}
+
+h1 {
+  font-size: 16px;
+  color: #444444;
+}
+
+.container {
+  text-align: center;
+  margin: 5px;
+  font-size: 13px;
+}
+
+.offer {
+  border: 1px solid #cccccc;
+  margin: 4px;
+  width: 400px;
+  display: inline-block;
+  text-align: center;
+}
+
+.offer-title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #00b3b3;
+  padding: 15px;
+}
+
+.offer-contents {
+  padding: 20px;
+  background-color: #fafafa;
+}
+
+table {
+  width: 100%;
+  background-color: #ffffff;
+  text-align: left;
+  border-collapse: collapse;
+}
+
+table th {
+  color: #777777;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 10px;
+  border-bottom: solid 1px #f1f1f1
+}
+
+table td {
+  color: #444444;
+  font-weight: lighter;
+  padding: 20px 10px;
+  border-bottom: solid 1px #f1f1f1;
+}
+
+.final-value {
+  color: #2222ff;
+  font-weight: bold;
+}
